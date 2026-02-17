@@ -3,7 +3,7 @@ include(CheckIncludeFiles)
 include(GNUInstallDirs)
 
 set(CMAKE_CXX_EXTENSIONS OFF)
-set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD 15)
 
 project(libbolt_rt_project)
 
